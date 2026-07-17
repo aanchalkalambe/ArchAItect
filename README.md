@@ -6,6 +6,8 @@
 
 *Describe it. See it. Refine it. Repeat.*
 
+### 🔗 [Try the Live Demo](https://archaitect.streamlit.app/)
+
 </div>
 
 ---
@@ -90,6 +92,10 @@ No local model weights, no GPU required — generation happens serverlessly thro
 
 ## 🚀 Getting Started
 
+**Want to try it first?** → **[archaitect.streamlit.app](https://archaitect.streamlit.app/)** — no setup required.
+
+To run it locally:
+
 ```bash
 # 1. Clone and enter the project
 git clone <your-repo-url>
@@ -130,7 +136,6 @@ Get a free token at [huggingface.co/settings/tokens](https://huggingface.co/sett
 - [ ] Shareable project links for client collaboration
 
 ---
-
 
 <div align="center">
 
