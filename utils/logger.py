@@ -1,0 +1,19 @@
+"""
+Minimal logging setup so generation errors/timings are visible in the
+Streamlit server console (not just swallowed silently).
+"""
+
+import logging
+
+
+def get_logger(name: str = "archaitect") -> logging.Logger:
+    logger = logging.getLogger(name)
+    if not logger.handlers:
+        handler = logging.StreamHandler()
+        formatter = logging.Formatter(
+            "%(asctime)s | %(name)s | %(levelname)s | %(message)s"
+        )
+        handler.setFormatter(formatter)
+        logger.addHandler(handler)
+        logger.setLevel(logging.INFO)
+    return logger
